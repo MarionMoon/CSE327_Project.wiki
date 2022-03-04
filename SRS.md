@@ -20,7 +20,7 @@
 # History
 | NAME| Description |
 | --- | --- |
-| Marion Moon |	User needs, Operating environment, Constraints |
+| Marion Moon |	User Needs, Operating Environment, Constraints |
 | Fahian Oishy | Assumptions, Functional and Non-functional Requirements |
 | Nahian Maliha | Introduction, Purpose, Intended Audience, Intended use |
 | Md.Amrin Ibna Hasnath | Product Scope, Risk Definition, User Class & Characteristic, Overall Description  |
@@ -134,11 +134,10 @@ Important constraints:
 2.	Admin can see the user list, medicine list, food and diet chart list.
 3.	Also, admin can see the admin request page.
 4.	Admin can verify by seeing admin request page.
--
-###  As an admin, I want to update the Food and diet chart list
+
+- ###  As an admin, I want to update the Food and diet chart list
 
   Confirmation:
-
 1.	Admin can update the system by using admin id and password.
 2.	Admin can update the food and diet chart list.
 
