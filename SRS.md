@@ -58,14 +58,14 @@ Primarily, The scope of this document includes an overview of the Healthcare app
 -	Avoid the application in serious health condition.
 
 
-# 2	User Class and characteristics
+# 2 User Class and characteristics
 
--	User Who are worried about Their weight can use this application.
--	Who needs a healthy routine to maintain.
--	Patient who needs to take medicines in regular basis but can’t remember the time.
--	Health Conscious User.
+- User Who are worried about Their weight can use this application.
+- Who needs a healthy routine to maintain.
+- Patient who needs to take medicines in regular basis but can’t remember the time.
+- Health Conscious User.
 
-## 2.1	 Overall Description
+## 2.1 Overall Description
 1. All users have their own profiles.
 2. Only User can access their account with user id and password. So, information’s have security.
 3. System Can reads data like: Height, Weight, find out BMI. Then it gives user some idea regarding his/her health.
@@ -78,31 +78,31 @@ Primarily, The scope of this document includes an overview of the Healthcare app
 Our users will be people who are mainly health conscious and prefer to take care of           themselves regularly. Users will be in their 20s to 40s. Users will be able to create their account and use the application for a healthy routine. User can calculate their BMI by giving inputs to know if they are healthy, under-weight or over-weight. User can also get reminder for their medicine time. They have to store their medicine name and time and the app will notify them with an alarm. User can track their water intake every day. They have to give input of how many glasses water they have taken. Then app will remind them time to time how many more glasses of water they need to have. Users will also get proper diet chart based on their height, weight, and diseases. This diet chart will help users to have a healthy life.
 ## 2.3	 Operating Environment:
 The hardware, software and technology used should have following specifications:
--	Ability to connect to the Wi-Fi or mobile network.
--	Ability to exchange data over the network.
--	Touch screen for convenience or Keypad (in case touchpad not available).
--	Device must have android version 4.4 or newest versions and application will be developed using android studio.
--	Processor with speed of 500 MHz.
--	Ability to take input from user.
--	Device must have 512MB RAM or above.
--	Functional on android only.
+- Ability to connect to the Wi-Fi or mobile network.
+- Ability to exchange data over the network.
+- Touch screen for convenience or Keypad (in case touchpad not available).
+- Device must have android version 4.4 or newest versions and application will be developed using android studio.
+- Processor with speed of 500 MHz.
+- Ability to take input from user.
+- Device must have 512MB RAM or above.
+- Functional on android only.
 
 
-## 2.4	 Constraints:
+## 2.4 Constraints:
 Important constraints:
--	Login id & password of user must be valid.
--	For sign up, valid details must be provided by user.
--	New accounts with existing account details cannot be created.
--	In the device, sufficient memory must be available in order to store the data.
--	Without internet, this application will not work. But previous stored data will show without internet connection if the account is not singed out.
--	OS required: Android version 4.4+ on mobile/tablet platform
--	This application will not function on iOS.
--	The application should work on most home desktop and laptop computers which support JavaScript, HTML and android studio.
+- Login id & password of user must be valid.
+- For sign up, valid details must be provided by user.
+- New accounts with existing account details cannot be created.
+- In the device, sufficient memory must be available in order to store the data.
+- Without internet, this application will not work. But previous stored data will show without internet connection if the account is not singed out.
+- OS required: Android version 4.4+ on mobile/tablet platform
+- This application will not function on iOS.
+- The application should work on most home desktop and laptop computers which support JavaScript, HTML and android studio.
 ## 2.5 Assumptions 
-1.	Each user must have a valid user id and password.
-2.	Server must be running for the system to function.
-3.	Users must log in to the system to access any record.
-4.	Only the Admin can delete records.
+1. Each user must have a valid user id and password.
+2. Server must be running for the system to function.
+3. Users must log in to the system to access any record.
+4. Only the Admin can delete records.
 
 # 3. Requirements
 ## 3.1 Functional Requirements 
