@@ -108,28 +108,28 @@ Important constraints:
 ## 3.1 Functional Requirements 
 - ###  As a user, I want to create a profile and login to the system so that I can use the platform.
 
-Confirmation:
+  Confirmation:
 1.	Users can create a profile by using their name, email address, phone number, age, height, weight, gender and password.
 2.	A registered account login to the system by using email address and password.
 3.	By using one email address, user can create only one account.
 
 - ###  As a user, I want to get reminder for my medicine 
 
-Confirmation:
+  Confirmation:
 1.	Users can insert her or his medicine timing.
 2.	By inserting user’s medicine timing, user can get the notification.
 3.	User can get alarm by this system.
 
 - ###  As a user, I want to get a proper diet chart as my daily routine to be healthy
 
-Confirmation:
+  Confirmation:
 1.	Users can drop her or his proper details to get a healthy diet chart.
 2.	User can get his diet chart which is belong to his health issues or diseases.
 3.	A proper diet chart can lead user a healthy life.
 
 - ###  As an admin, I want to login into the system
 
-Confirmation:
+  Confirmation:
 1.	Admin can login to the system by using admin id and password.
 2.	Admin can see the user list, medicine list, food and diet chart list.
 3.	Also, admin can see the admin request page.
@@ -137,7 +137,7 @@ Confirmation:
 -
 ###  As an admin, I want to update the Food and diet chart list
 
-Confirmation:
+  Confirmation:
 
 1.	Admin can update the system by using admin id and password.
 2.	Admin can update the food and diet chart list.
