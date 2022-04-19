@@ -1,7 +1,7 @@
 # Meet Link: 
 meet.google.com/ame-btmn-zoz
 # Time - 
-.04.21  -  9p.m. - 9.40 p.m.
+16.03.22  -  9p.m. - 9.40 p.m.
 # Location - 
 Slack
 # Discussion about: 
