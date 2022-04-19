@@ -9,6 +9,7 @@ Google meet
 
 
 # Information
+- Marion Moon and Fahian Oishy is doing Unit Testing Part and we almost done for our backend work. Md. Amrin Ibna Hasnath and Nahian Maliha is doing documentation tool and they are done with their frontend work in android studio.
 
 - Each member has been working on coding part and we are almost done with our application. There are few errors and management to be handled.
 
