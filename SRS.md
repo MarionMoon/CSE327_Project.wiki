@@ -18,7 +18,7 @@
 #  Software Engineering - CSE327
 #  5 March, 2022
 # History
-| NAME| Description |
+| NAME| SRS Description |
 | --- | --- |
 | Marion Moon |	User Needs, Operating Environment, Constraints |
 | Fahian Oishy | Assumptions, Functional and Non-functional Requirements |
