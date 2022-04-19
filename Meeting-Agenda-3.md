@@ -4,6 +4,9 @@ http://meet.google.com/ubg-vbkc-hkk
 
 # Time
 17-04-2022; 7:30 pm-8:45 pm
+# Location
+Google meet
+
 
 # Information
 
