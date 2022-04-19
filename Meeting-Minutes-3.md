@@ -15,9 +15,9 @@ Slack, Meet
 # Actions
 | NAME| Description |
 | --- | --- |
-| Marion Moon |	Frontend and unit testing |
-| Fahian Oishy | Frontend and unit testing |
-| Nahian Maliha | Backend and documentation tool |
-| Md.Amrin Ibna Hasnath | Backend and documentation tool | 
+| Marion Moon |	Backend and unit testing |
+| Fahian Oishy | Backend and unit testing |
+| Nahian Maliha | Frontend and documentation tool |
+| Md.Amrin Ibna Hasnath | Frontend and documentation tool | 
 
 - We all group members have worked together in frontend, backend, documentation tool and unit testing but actions which have more dealt with specific members are given above.
