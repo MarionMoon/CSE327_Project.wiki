@@ -2,15 +2,9 @@
 http://meet.google.com/ubg-vbkc-hkk
 
 # Time:
-01-04-22; 10.44 p.m. - 11.20 p.m. 
+01-03-22; 10.44 p.m. - 11.20 p.m. 
 
 # Discussion about: 
-Documentation tools.
- 
-**User Interface**- Fahian Oishy
 
-**Use Case Diagram**- Marion Moon
-
-**Coding Standard**- Amrin Ibne Hasnath
-
-**Documentation Tools**- Nahian Maliha
+We have discussed about creating Trello, Slack, and GitHub account.
+We have discussed about SRS and divided sections of SRS between each group members. 
